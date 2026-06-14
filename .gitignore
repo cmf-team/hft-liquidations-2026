@@ -1,0 +1,12 @@
+# local parquet data (~5 GB)
+data/**/*.parquet
+data/**/*
+!data/.gitkeep
+
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/

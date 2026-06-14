@@ -22,7 +22,25 @@ strategies/liq_filter/       # Application: liquidation-based maker filter
   submission.py              # make_filter (final entry point for hidden test)
 
 notebooks/                   # Experiments and analysis
+eda/                         # Week 1 EDA (descriptive analysis, see below)
 data/                        # Parquet files (not in git)
+```
+
+## Week 1 EDA (`eda/`)
+
+Exploratory analysis for BTC/ETH perps (Dec 2025 – Feb 2026). Summary: `eda/common-findings.md`.
+
+| File | Contents |
+|---|---|
+| `eda/common.ipynb` | Phases 1–7: data quality, market structure, flow, liquidations |
+| `eda/cascades.ipynb` | Bybit liquidation deep-dive: cascades, seasonality, event study |
+| `eda/figs/` | Exported PNG figures |
+
+Notebooks use paths relative to `eda/` (`../data/...`). Run from repo root:
+
+```bash
+pip install -r requirements.txt
+jupyter lab eda/common.ipynb
 ```
 
 ## Quick start
