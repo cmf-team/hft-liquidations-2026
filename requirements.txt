@@ -1,4 +1,10 @@
+# core / strategies
 pandas>=2.0
 numpy>=1.24
 pyarrow>=14.0
 lightgbm>=4.0
+
+# eda notebooks
+polars>=1.41
+matplotlib>=3.10
+jupyterlab>=4.0
